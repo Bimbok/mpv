@@ -28,7 +28,7 @@ Wayland-tuned [mpv](https://mpv.io/) media player configuration featuring VAAPI 
 
 ## Tethys OSC Palette
 
-Configured in `script-opts/tethys.conf` and generated dynamically by Matugen.
+Configured in `script-opts/tethys.conf` and generated dynamically by [Bimbok/matugen](https://github.com/Bimbok/matugen).
 
 | Element | Value |
 | :---: | :---: |
